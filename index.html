@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎥 Farahnaz Movie Theater 🍿</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    
+</head>
+<body>
+    <section class="Theater">
+        <h1>Farahnaz Movie Theater</h1>
+<div class="screen">
+   <video id="movie" controls>
+        <source src="media/trailer.mp4" type="video/mp4">
+    </video>
+</div>
+<div class="buttons">
+    <button onclick="playAgain()">▶ Play Again</button>
+   <button onclick="rateMovie()">⭐ Rate It</button>
+</div>
+    </section>
+    <script>
+  function playAgain() {
+    const video = document.getElementById("movie");
+    video.currentTime = 0;
+    video.play();
+  }
+
+  function rateMovie() {
+    alert("⭐ Thanks for rating this movie!");
+  }
+</script>
+
+</body>
+</html>
